@@ -1,0 +1,9 @@
+# Phase 1: data and eval
+pandas==2.2.3
+pyarrow>=17
+datasets>=3.0
+rapidfuzz>=3.9
+requests>=2.32
+python-dotenv>=1.0
+tldextract>=5.1
+pytest>=8.0

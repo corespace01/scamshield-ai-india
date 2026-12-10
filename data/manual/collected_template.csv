@@ -1,0 +1,3 @@
+text,label,scam_type,tactics,channel,lang,where_found
+"Dear customer your electricity connection will be disconnected tonight at 9:30 pm because previous month bill was not updated. Please call our electricity officer 98XXXXXX10",scam,electricity,urgency;fear;authority,sms,,news article screenshot
+"Your BESCOM bill of Rs 1240 for Nov is generated. Due date 15-12. Pay via BESCOM app or bescom.co.in",legit,none,,sms,,my inbox
